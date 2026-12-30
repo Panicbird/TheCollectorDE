@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "收藏品製作、交貨、兌換與自動補料",
     "AcceptsFeedback": false,
-    "LastUpdate": 1798664231,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.15.zip",
+    "LastUpdate": 1798664475,
+    "DownloadLinkInstall": "https://github.com/Panicbird/TheCollectorDE/releases/latest/download/TheCollectorDE.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.15.zip",
+    "DownloadLinkUpdate": "https://github.com/Panicbird/TheCollectorDE/releases/latest/download/TheCollectorDE.zip",
     "Changelog": "補貨返回兵營時等待正確區域與 vnavmesh 就緒，尋路失敗自動重試。"
   }
 ]
