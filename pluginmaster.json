@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "Author": "Ashy / Panicbird (DE)",
+    "Name": "TheCollectorDE",
+    "InternalName": "TheCollector",
+    "AssemblyVersion": "0.8.1.14",
+    "Description": "支援 Artisan 清單製作、收藏品交貨、票據兌換、素材與水晶補充、交貨後 NPC 維修及啟動時返回母服。輸入 /collector 開啟主畫面。與原版 TheCollector 共用識別名稱，請勿同時啟用。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Panicbird/TheCollectorDE",
+    "Tags": [
+      "collectables",
+      "automation"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "收藏品製作、交貨、兌換與自動補料",
+    "AcceptsFeedback": false,
+    "LastUpdate": 1798642667,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.14.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.14.zip"
+  }
+]
