@@ -1,6 +1,10 @@
 # TheCollectorDE
 
-目前版本 **0.8.1.14**，適用於 Dalamud API 15。此倉庫提供 DE 版安裝包與更新清單。原作為 Ashy 的 [The Collector](https://github.com/Ashylila/TheCollector)。
+目前版本 **0.8.1.15**，適用於 Dalamud API 15。此倉庫提供 DE 版安裝包與更新清單。原作為 Ashy 的 [The Collector](https://github.com/Ashylila/TheCollector)。
+
+## 本版修正
+
+補貨返回兵營時等待正確區域與 vnavmesh 就緒，尋路失敗自動重試。
 
 ## 安裝
 
@@ -19,4 +23,4 @@ DE 版沿用 TheCollector 內部名稱。請勿與原版或本機開發版同時
 
 ## 安裝包驗證
 
-TheCollectorDE-0.8.1.14.zip 的 SHA-256 為 DA7E1C04676490815B0E04049291C0A9D2879F9E7B8DD8096C9866136E374F28。
+TheCollectorDE-0.8.1.15.zip 的 SHA-256 為 A4D695828B664A8C1CB71BCE1DA51FA2AF832DE132B81873B5A913DBECABACF4。

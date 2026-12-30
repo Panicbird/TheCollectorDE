@@ -3,7 +3,7 @@
     "Author": "Panicbird (DE)",
     "Name": "TheCollectorDE",
     "InternalName": "TheCollector",
-    "AssemblyVersion": "0.8.1.14",
+    "AssemblyVersion": "0.8.1.15",
     "Description": "支援 Artisan 清單製作、收藏品交貨、票據兌換、素材與水晶補充、交貨後 NPC 維修及啟動時返回母服。輸入 /collector 開啟主畫面。與原版 TheCollector 共用識別名稱，請勿同時啟用。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Panicbird/TheCollectorDE",
@@ -18,10 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "收藏品製作、交貨、兌換與自動補料",
     "AcceptsFeedback": false,
-    "LastUpdate": 1798642804,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.14.zip",
+    "LastUpdate": 1798664231,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.15.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.14.zip"
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.15.zip",
+    "Changelog": "補貨返回兵營時等待正確區域與 vnavmesh 就緒，尋路失敗自動重試。"
   }
 ]
