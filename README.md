@@ -19,4 +19,4 @@ DE 版沿用 TheCollector 內部名稱。請勿與原版或本機開發版同時
 
 ## 安裝包驗證
 
-$zip 的 SHA-256 為 $hash。
+TheCollectorDE-0.8.1.14.zip 的 SHA-256 為 DA7E1C04676490815B0E04049291C0A9D2879F9E7B8DD8096C9866136E374F28。

@@ -1,6 +1,6 @@
 [
   {
-    "Author": "Ashy / Panicbird (DE)",
+    "Author": "Panicbird (DE)",
     "Name": "TheCollectorDE",
     "InternalName": "TheCollector",
     "AssemblyVersion": "0.8.1.14",
@@ -18,7 +18,7 @@
     "LoadPriority": 0,
     "Punchline": "收藏品製作、交貨、兌換與自動補料",
     "AcceptsFeedback": false,
-    "LastUpdate": 1798642667,
+    "LastUpdate": 1798642804,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Panicbird/TheCollectorDE/main/TheCollectorDE-0.8.1.14.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
